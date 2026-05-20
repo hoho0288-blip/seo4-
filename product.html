@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>產品詳情 | Otaku Kingdom</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .product-detail {
+            display: flex;
+            gap: 4rem;
+            padding: 12rem 5% 8rem;
+            align-items: flex-start;
+        }
+        .product-img {
+            flex: 1;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid var(--glass-border);
+        }
+        .product-img img { width: 100%; display: block; }
+        .product-info { flex: 1; }
+        .product-info h1 { font-size: 3rem; margin-bottom: 1rem; }
+        .product-info .category-tag {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 5px;
+            margin-bottom: 2rem;
+            color: var(--text-muted);
+        }
+        .product-info .price { font-size: 2.5rem; color: var(--primary); font-weight: 800; margin-bottom: 2rem; }
+        .product-info p { font-size: 1.1rem; color: var(--text-muted); margin-bottom: 3rem; }
+        @media (max-width: 968px) {
+            .product-detail { flex-direction: column; padding-top: 8rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">萌寵樂園</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">首頁</a></li>
+                <li><a href="about.html">關於我們</a></li>
+                <li><a href="category-dogs.html">狗狗用品</a></li>
+                <li><a href="category-cats.html">貓貓用品</a></li>
+                <li><a href="category-hamsters.html">倉鼠用品</a></li>
+                <li><a href="category-rabbits.html">兔子用品</a></li>
+                <li><a href="category-fish.html">水族用品</a></li>
+                <li><a href="contact.html">聯絡我們</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="product-detail">
+        <div class="product-img">
+            <img id="product-img" src="" alt="">
+        </div>
+        <div class="product-info">
+            <span id="product-category" class="category-tag"></span>
+            <h1 id="product-name"></h1>
+            <div id="product-price" class="price"></div>
+            <p id="product-desc"></p>
+            <a href="#" class="btn btn-primary">立即預購</a>
+        </div>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="main.js"></script>
+    <script>
+        window.onload = loadProductDetail;
+    </script>
+</body>
+</html>

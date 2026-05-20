@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>聯絡我們 | Otaku Kingdom</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 12rem 5% 8rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+        .contact-info h1 { font-size: 3rem; margin-bottom: 2rem; }
+        .contact-form {
+            background: var(--bg-card);
+            padding: 3rem;
+            border-radius: 20px;
+            border: 1px solid var(--glass-border);
+        }
+        .form-group { margin-bottom: 1.5rem; }
+        .form-group label { display: block; margin-bottom: 0.5rem; color: var(--text-muted); }
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            background: rgba(0,0,0,0.3);
+            border: 1px solid var(--glass-border);
+            border-radius: 10px;
+            color: white;
+        }
+        @media (max-width: 768px) {
+            .contact-container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">萌寵樂園</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">首頁</a></li>
+                <li><a href="about.html">關於我們</a></li>
+                <li><a href="category-dogs.html">狗狗用品</a></li>
+                <li><a href="category-cats.html">貓貓用品</a></li>
+                <li><a href="category-hamsters.html">倉鼠用品</a></li>
+                <li><a href="category-rabbits.html">兔子用品</a></li>
+                <li><a href="category-fish.html">水族用品</a></li>
+                <li><a href="contact.html">聯絡我們</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contact-container">
+        <div class="contact-info">
+            <h1>聯絡我們</h1>
+            <p style="margin-bottom: 2rem; color: var(--text-muted);">有任何關於公仔收藏、預購進度或售後服務的問題嗎？歡迎透過以下方式與我們聯繫。</p>
+            <div style="margin-bottom: 1rem;"><strong>地址：</strong> 台北市萬華區武昌街二段 (西門町店)</div>
+            <div style="margin-bottom: 1rem;"><strong>電話：</strong> 02-2345-6789</div>
+            <div style="margin-bottom: 1rem;"><strong>信箱：</strong> support@otakukingdom.tw</div>
+        </div>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('感謝您的訊息！我們將儘快回覆。');">
+            <div class="form-group">
+                <label>姓名</label>
+                <input type="text" placeholder="您的稱呼" required>
+            </div>
+            <div class="form-group">
+                <label>電子信箱</label>
+                <input type="email" placeholder="example@mail.com" required>
+            </div>
+            <div class="form-group">
+                <label>訊息內容</label>
+                <textarea rows="5" placeholder="請輸入您的問題..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">發送訊息</button>
+        </form>
+    </main>
+
+    <footer style="padding: 4rem 5%; text-align: center; border-top: 1px solid var(--glass-border);">
+        <p>&copy; 2026 萌寵樂園. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
